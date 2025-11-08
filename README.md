@@ -81,3 +81,4 @@ estore-backend-service    ClusterIP      10.96.190.101   <none>          5000/TC
 - Add HorizontalPodAutoscaler to scale based on CPU/memory or custom metrics.
 - Add a proper CI/CD pipeline to automate builds & deployments.
 
+"# IN-SEM-LAB-2" 
